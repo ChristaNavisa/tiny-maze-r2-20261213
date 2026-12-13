@@ -1,4 +1,4 @@
-import os;c,=os.listdir('/input');f=iter(open('/input/'+c).read().split());u=open('/output/'+c,'w')
+import os;c,=os.listdir('/input');f=iter(open('/input/'+c).read().split());u=open('/output/'+c[:-2]+'out','w')
 for _ in range(int(next(f))):
  n,h=int(next(f)),int(next(f))+1;e=' '*h+' '.join(next(f)for _ in range(n))+' '*h;r=[e.find('S')];s={r[0]:0}
  for i in r:
